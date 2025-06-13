@@ -13,7 +13,7 @@ Once you have this unicode value you can test it in a terminal to make sure it w
 ![25-06-4-kitty](https://github.com/user-attachments/assets/7b173fd8-116a-4417-91e9-ee2e6b2e1562)
 
 
-After that, to get the code run this (where F021 is the unicode value for our target glyph):
+After that, to get the mpv compatible decimal code run this (where F021 is the unicode value for our target glyph):
 
 ```bash
 echo -e \uF021 | od -An -t u1 | sed 's: :\\\:g' | sed 's:\\\\\\\.*::g'
