@@ -12,13 +12,24 @@ Once you have this unicode value you can test it in a terminal to make sure it w
 
 ![25-06-1-kitty](https://github.com/user-attachments/assets/04d4081b-8421-4448-b8a8-4ec7513c2c4d)
 
-After that, to get the code run this:
+After that, to get the code run this (where F021 is the unicode value for our target glyph):
 
 ```bash
 echo -e \uF021 | od -An -t u1 | sed 's: :\\\:g' | sed 's:\\\\\\\.*::g'
 ```
+<details>
+<summary>Alternate method for uncidoe values that contain more than 4 characters (like 01F5D8)</summary>
 
-where F021 is the unicode for your desired glyph.
+If the unicode value is more than 4 characters the bash command will not work. I have not been able to find a bash command that'll work with more than a 4 character unicode, therefore you will have to use a lua script to do it.
+
+```lua
+glyph='\u{01F5D8}' output=''
+for i = 1, #glyph do output = output .. '\\' .. string.byte(glyph, i) end
+print(output)
+```
+
+Which can be executed with `lua script.lua`
+</details>
 
 You should get a code like this: `\239\128\161`
 
@@ -29,3 +40,4 @@ Like so:
 
 And now my loop icon has been replaced with the example icon:
 ![image](https://github.com/user-attachments/assets/07438fd9-1d26-42a2-91d3-34cd1d17c6b1)
+
