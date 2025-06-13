@@ -1,0 +1,31 @@
+First browse to `/usr/share/fonts` where your fonts are stored. then pick a font (fontawesome/fa is often a good choice, there's also notosanssymbols)
+
+Drop your selected font onto this page: https://fontdrop.info/?darkmode=true
+
+This will allow you to view all the font glyphs and their associated unicode value.
+
+Here's an example potential replacement for the loop symbol for instance:
+
+![25-06-0-chromium](https://github.com/user-attachments/assets/b2116d62-3667-48c0-8d27-346b530d123d)
+
+Once you have this unicode value you can test it in a terminal to make sure it will look right.
+
+![25-06-1-kitty](https://github.com/user-attachments/assets/04d4081b-8421-4448-b8a8-4ec7513c2c4d)
+
+After that, to get the code run this:
+
+```bash
+echo -e \uF021 | od -An -t u1 | sed 's: :\\\:g' | sed 's:\\\\\\\.*::g'
+```
+
+where F021 is the unicode for your desired glyph.
+
+You should get a code like this: `\239\128\161`
+
+Which you can then place in `~/.config/mpv/scripts/osc.lua` under `local icons = {` to replace the icon for one of the buttons defined in there.
+
+Like so:
+![25-06-2-featherpad](https://github.com/user-attachments/assets/5c96957f-9c24-41c6-8bf5-3851e84bc506)
+
+And now my loop icon has been replaced with the example icon:
+![image](https://github.com/user-attachments/assets/07438fd9-1d26-42a2-91d3-34cd1d17c6b1)
