@@ -10,7 +10,8 @@ Here's an example potential replacement for the loop symbol for instance:
 
 Once you have this unicode value you can test it in a terminal to make sure it will look right.
 
-![25-06-1-kitty](https://github.com/user-attachments/assets/04d4081b-8421-4448-b8a8-4ec7513c2c4d)
+![25-06-4-kitty](https://github.com/user-attachments/assets/7b173fd8-116a-4417-91e9-ee2e6b2e1562)
+
 
 After that, to get the code run this (where F021 is the unicode value for our target glyph):
 
