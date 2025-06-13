@@ -40,5 +40,5 @@ Like so:
 ![25-06-2-featherpad](https://github.com/user-attachments/assets/5c96957f-9c24-41c6-8bf5-3851e84bc506)
 
 And now my loop icon has been replaced with the example icon:
-![image](https://github.com/user-attachments/assets/07438fd9-1d26-42a2-91d3-34cd1d17c6b1)
+![25-06-3-mpv](https://github.com/user-attachments/assets/4c10bd20-4e7e-4abf-a55f-0ab06e6d4e47)
 
