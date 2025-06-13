@@ -19,7 +19,7 @@ After that, to get the mpv compatible decimal code run this (where F021 is the u
 echo -e \uF021 | od -An -t u1 | sed 's: :\\\:g' | sed 's:\\\\\\\.*::g'
 ```
 <details>
-<summary>Alternate method for uncidoe values that contain more than 4 characters (like 01F5D8)</summary>
+<summary>Alternate method for unicode values that contain more than 4 characters (like 01F5D8)</summary>
 
 If the unicode value is more than 4 characters the bash command will not work. I have not been able to find a bash command that'll work with more than a 4 character unicode, therefore you will have to use a lua script to do it.
 
